@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these tables, please cite them as below."
+title: "Jobven Job Postings Report"
+type: dataset
+authors:
+  - name: "Jobven"
+    website: "https://jobven.com"
+license: CC-BY-4.0
+url: "https://jobven.com/report"
+repository-code: "https://github.com/poliha/jobven-job-postings"
+abstract: >-
+  Monthly shares of open job postings read from employers' own careers sites:
+  postings that state pay, work arrangement, industry, top skills and careers
+  platform, by country. Shares only, no counts.
+keywords:
+  - job postings
+  - pay transparency
+  - remote work
+  - labour market
+version: "unreleased"
+date-released: "1970-01-01"
